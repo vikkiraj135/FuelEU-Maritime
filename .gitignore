@@ -1,0 +1,55 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Temporary files
+.tmp/
+temp/
+*.tmp
+
+# Cache
+.cache/
+.next/cache/
+.vite/
+vite.config.ts.timestamp*
+eslintcache
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+.history/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Packed files
+*.zip
+*.tar
+*.tgz
+
+# Git
+.git/
